@@ -1,0 +1,7 @@
+.sec-contact { padding-bottom: 40px; }
+.contact-text { max-width: 36em; color: var(--muted); font-size: 1.1875rem; }
+.contact-email { display: inline-block; margin: 28px 0 40px; font-size: clamp(1.625rem, 0.9rem + 3.2vw, 3.5rem); font-weight: 700; line-height: 1.15; letter-spacing: -0.03em; color: var(--accent); text-decoration-thickness: 2px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 20px 56px; }
+.contact-links dt { font-size: 0.9375rem; color: var(--muted); }
+.contact-links a { display: inline-block; padding-block: 4px; }
+.sec-contact footer { margin-top: 80px; font-size: 0.9375rem; color: var(--muted); }

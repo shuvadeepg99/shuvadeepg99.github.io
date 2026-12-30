@@ -1,0 +1,36 @@
+.programme { margin-top: 36px; }
+.programme-head { display: grid; grid-template-columns: 168px minmax(0, 1fr) auto; gap: 24px 32px; align-items: start; }
+.sec-courses .cgpa { font-size: 3.75rem; font-weight: 700; line-height: 1; letter-spacing: -0.04em; }
+.sec-courses .cgpa span { display: block; margin-top: 8px; font-size: 0.9375rem; font-weight: 400; letter-spacing: 0; color: var(--muted); }
+.sec-courses .note { font-weight: 600; color: var(--accent); }
+.counts { display: flex; flex-wrap: wrap; gap: 16px 32px; }
+.counts b { display: block; font-size: 2.25rem; line-height: 1.1; letter-spacing: -0.03em; }
+.counts li:first-child b { color: var(--accent); }
+.counts small { font-size: 0.875rem; color: var(--muted); }
+.programme table { width: 100%; margin-top: 32px; border-collapse: collapse; text-align: left; }
+.programme thead th { padding: 0 16px 10px 0; font-size: 0.9375rem; font-weight: 400; color: var(--muted); }
+.programme .term th { padding: 28px 0 10px; font-weight: 700; border-bottom: 1px solid var(--muted); }
+.programme .term span { float: right; font-weight: 400; color: var(--muted); }
+.programme td { padding: 11px 16px 11px 0; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+.programme td.code { font-family: var(--mono); font-size: 0.875rem; }
+.programme .code { width: 7.5em; white-space: nowrap; color: var(--muted); }
+.programme .type { width: 10.5em; color: var(--muted); }
+.programme .credits { width: 5em; color: var(--muted); }
+.programme .grade { width: 3.5em; padding-right: 0; text-align: right; font-weight: 700; }
+.programme thead .grade { font-weight: 400; }
+.programme .grade.top { color: var(--accent); }
+.programme tbody tr:not(.term):hover td { background: var(--surface); }
+@media (max-width: 900px) { .programme-head { grid-template-columns: auto minmax(0, 1fr); } .counts { grid-column: 1 / -1; } }
+@media (max-width: 640px) {
+  /* Each course becomes: name and grade, then code, type and credits below. */
+  .programme-head { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .programme thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .programme tbody tr:not(.term) { display: flex; flex-wrap: wrap; gap: 0 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+  .programme table, .programme tbody, .programme .term, .programme .term th { display: block; }
+  .programme td { padding: 0; border: 0; }
+  .programme td.name { order: 1; flex: 1 1 calc(100% - 60px); }
+  .programme td.grade { order: 2; flex: none; width: 48px; }
+  .programme td:is(.code, .type, .credits) { order: 3; width: auto; font-size: 0.9375rem; }
+  .programme td:empty { display: none; }
+  .programme td.credits::after { content: " credits"; }
+}
