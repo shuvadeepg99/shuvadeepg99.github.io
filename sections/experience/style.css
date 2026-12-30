@@ -1,0 +1,15 @@
+.jobs > li { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 8px 32px; padding-bottom: 56px; }
+.jobs > li:last-child { padding-bottom: 0; }
+.jobs .dates { position: relative; padding-left: 24px; color: var(--muted); font-size: 1rem; }
+.jobs .dates::before { content: ""; position: absolute; z-index: 1; left: 0; top: 0.5em; width: 11px; height: 11px; border-radius: 50%; background: var(--bg); border: 2px solid var(--muted); }
+.jobs .current .dates { color: var(--accent); }
+.jobs .current .dates::before { background: var(--accent); border-color: var(--accent); }
+.jobs > li:not(:last-child) .dates::after { content: ""; position: absolute; left: 5px; top: 1.4em; bottom: -60px; width: 1px; background: var(--line); }
+.jobs h3 { font-size: 1.5rem; }
+.jobs .role { margin: 4px 0 18px; }
+.jobs .points { max-width: 74ch; }
+.jobs .tags { margin-top: 18px; }
+@media (max-width: 760px) {
+  .jobs > li { grid-template-columns: minmax(0, 1fr); padding-bottom: 44px; }
+  .jobs > li:not(:last-child) .dates::after { content: none; }
+}

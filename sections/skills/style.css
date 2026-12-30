@@ -1,0 +1,8 @@
+.skills > div { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 8px 32px; padding: 22px 0; border-top: 1px solid var(--line); }
+.skills > div:first-child { padding-top: 0; border-top: 0; }
+.skills dt { color: var(--muted); line-height: 1.6; }
+.skills dd { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 26px; font-size: 1.25rem; font-weight: 500; line-height: 1.5; }
+.skills button { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.skills button:hover { color: var(--accent); }
+.skills-hint { margin-top: 12px; font-size: 0.9375rem; }
+@media (max-width: 760px) { .skills > div { grid-template-columns: minmax(0, 1fr); } }
